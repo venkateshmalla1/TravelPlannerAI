@@ -1,0 +1,20 @@
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 184, 77, 0.2), transparent 34%),
+    radial-gradient(circle at top right, rgba(69, 160, 232, 0.16), transparent 28%),
+    linear-gradient(180deg, #fbfaf6 0%, #f4efe8 100%);
+}
+
+.app-shell main {
+  flex: 1 0 auto;
+}
+
+.app-navbar {
+  background: rgba(15, 23, 42, 0.88) !important;
+  backdrop-filter: blur(16px);
+}
+
+.app-footer {
+  background: rgba(15, 23, 42, 0.92);
+}
